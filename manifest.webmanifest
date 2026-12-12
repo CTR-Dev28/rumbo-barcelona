@@ -1,7 +1,7 @@
 {
-  "name": "Rumbo Barcelona",
+  "name": "Rumbo \u00b7 Barcelona & Japan",
   "short_name": "Rumbo",
-  "description": "Family guide to Barcelona: rides, food, sights, run & ride, Bar\u00e7a.",
+  "description": "Family travel guide: Barcelona, and Japan from Osaka to Tokyo. Rides, food, sights, run & ride.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
